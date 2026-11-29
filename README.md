@@ -19,7 +19,7 @@ I'm mostly interested in AI agents, reinforcement learning and getting models to
 | Project | What it does | Tech |
 |---|---|---|
 | [walking-loop-rl](https://github.com/Arkaktus/walking-loop-rl) | RL agent that plans a walk of a chosen length on real OpenStreetMap data, starting and ending at home | Python, Gymnasium, PPO |
-| MMA fight predictor ([demo](https://youtu.be/QCyFkpE5veI)) | Agents collect fighter stats, news and betting odds to predict UFC fights, and explain each prediction | LLM agents, XGBoost, DiCE, Streamlit |
+| [mma-fight-predictor](https://github.com/Arkaktus/mma-fight-predictor) ([demo](https://youtu.be/QCyFkpE5veI)) | Agents collect fighter stats, news and betting odds to predict UFC fights, and explain each prediction | LLM agents, XGBoost, DiCE, Streamlit |
 | [Credit scoring tool](https://github.com/michudud04/IDSS-German-Credit-Score) | Team project: approves, reviews or rejects credit requests by combining ML models with business rules | Python, ML, rule-based logic |
 | GPU scaling labs | Scaled a CUDA + MPI solver from 1 to 16 NVIDIA H100 GPUs (13.6x speedup) and sped up PyTorch training of a Vision Transformer | CUDA, MPI, PyTorch |
 
