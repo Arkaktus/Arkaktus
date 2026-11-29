@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Arkadiusz
 
-<!--
-**Arkaktus/Arkaktus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science engineering student (burgerlijk ingenieur, AI specialisation) at VUB in Brussels, graduating in 2027.
 
-Here are some ideas to get you started:
+- Master's thesis on multimodal anomaly detection in time series, at the VUB AI Lab
+- Interested in AI agents and how companies can actually put them to use
+- Three years as a technical advisor in an IT store in Brussels before that
+- Languages: French, English, Polish, Dutch, Slovak
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+- [walking-loop-rl](https://github.com/Arkaktus/walking-loop-rl): an RL agent (PPO) that plans walking loops of a chosen duration on real OpenStreetMap data
+
+### Contact
+
+arkazaleski@gmail.com
