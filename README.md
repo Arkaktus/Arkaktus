@@ -6,7 +6,7 @@
 
 I'm Arek, a Master's student in Computer Science engineering at VUB in Brussels, specialising in AI. I'm currently on Erasmus at UPC in Barcelona and starting my thesis at the VUB AI Lab.
 
-I'm mostly interested in AI agents, reinforcement learning and getting models to run fast on GPUs. Before my Master's I spent three years advising customers in an IT store in Brussels, which is where I learned to explain tech to people who don't work in it.
+I'm mostly interested in AI agents, reinforcement learning and getting models to run fast on GPUs. Before my Master's I spent two years advising customers in an IT store in Brussels, which is where I learned to explain tech to people who don't work in it.
 
 ## Right now
 
