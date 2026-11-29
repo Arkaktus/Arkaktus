@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111c33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <style>
+      .f { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+
+  <!-- decorative network -->
+  <g stroke="#4f8cff" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <path d="M820 70 L905 120 L990 80 L1080 135 L1140 75"/>
+    <path d="M905 120 L940 205 L1040 230 L1080 135"/>
+    <path d="M820 70 L860 190 L940 205"/>
+    <path d="M990 80 L1040 230"/>
+    <path d="M1040 230 L1130 215"/>
+  </g>
+  <g fill="#4f8cff" fill-opacity="0.55">
+    <circle cx="820" cy="70" r="4"/><circle cx="905" cy="120" r="5"/>
+    <circle cx="990" cy="80" r="4"/><circle cx="1080" cy="135" r="6"/>
+    <circle cx="1140" cy="75" r="3.5"/><circle cx="860" cy="190" r="3.5"/>
+    <circle cx="940" cy="205" r="4.5"/><circle cx="1040" cy="230" r="5"/>
+    <circle cx="1130" cy="215" r="3.5"/>
+  </g>
+  <circle cx="1080" cy="135" r="13" fill="none" stroke="#2dd4bf" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <rect x="64" y="72" width="56" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="138" class="f" font-size="50" font-weight="700" fill="#f1f5f9">Arkadiusz Zaleski</text>
+  <text x="64" y="182" class="f" font-size="24" font-weight="500" fill="#93b4ff">Computer Science Engineering student · AI</text>
+  <text x="64" y="218" class="f" font-size="18" fill="#94a3b8">VUB · Brussels, Belgium · graduating 2027</text>
+
+  <!-- spoken languages -->
+  <g class="f" font-size="14" font-weight="600">
+    <rect x="64" y="240" width="40" height="26" rx="13" fill="#1e2a44"/><text x="84" y="258" text-anchor="middle" fill="#cbd5e1">FR</text>
+    <rect x="112" y="240" width="40" height="26" rx="13" fill="#1e2a44"/><text x="132" y="258" text-anchor="middle" fill="#cbd5e1">EN</text>
+    <rect x="160" y="240" width="40" height="26" rx="13" fill="#1e2a44"/><text x="180" y="258" text-anchor="middle" fill="#cbd5e1">PL</text>
+    <rect x="208" y="240" width="40" height="26" rx="13" fill="#1e2a44"/><text x="228" y="258" text-anchor="middle" fill="#cbd5e1">NL</text>
+    <rect x="256" y="240" width="40" height="26" rx="13" fill="#1e2a44"/><text x="276" y="258" text-anchor="middle" fill="#cbd5e1">SK</text>
+  </g>
+</svg>
