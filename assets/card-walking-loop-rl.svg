@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111c33"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#4f8cff"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient></defs>
+<rect width="600" height="230" rx="16" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="599" height="229" rx="16" fill="none" stroke="#24324f"/>
+<g opacity="0.9">
+<path d="M470 140 C 440 110, 450 60, 500 50 C 545 42, 575 80, 560 112 C 548 140, 505 150, 470 140 Z"
+ fill="none" stroke="#2dd4bf" stroke-width="3" stroke-dasharray="7 6" stroke-opacity="0.7"/>
+<g stroke="#4f8cff" stroke-opacity="0.18" stroke-width="1.5">
+<path d="M430 40 L590 40 M430 80 L590 80 M430 120 L590 120 M440 30 L440 160 M490 30 L490 160 M540 30 L540 160"/></g>
+<circle cx="470" cy="140" r="9" fill="#2dd4bf"/><circle cx="470" cy="140" r="16" fill="none" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="2"/>
+</g>
+<rect x="40" y="36" width="36" height="4" rx="2" fill="url(#accent)"/>
+<text x="40" y="74" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f1f5f9">walking-loop-rl</text>
+<text x="40" y="108" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">RL agent that plans walking loops of a</text>
+<text x="40" y="132" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">chosen duration on real OpenStreetMap data.</text>
+<rect x="40" y="172" width="70" height="32" rx="16" fill="#1a2540"/>
+<text x="75" y="193" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#93b4ff">Python</text>
+<rect x="120" y="172" width="99" height="32" rx="16" fill="#1a2540"/>
+<text x="169" y="193" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#93b4ff">Gymnasium</text>
+<rect x="229" y="172" width="54" height="32" rx="16" fill="#1a2540"/>
+<text x="256" y="193" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#93b4ff">PPO</text>
+<rect x="293" y="172" width="71" height="32" rx="16" fill="#1a2540"/>
+<text x="328" y="193" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#93b4ff">OSMnx</text>
+</svg>
